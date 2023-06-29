@@ -70,9 +70,3 @@ Use the ```space``` key to stop all playing midi channels and notes. This also r
 
 ## Quitting
 process can be closed with ```shift + q``` .
-
-## More Screenshots
-
-![A screenshot of miditracker in action, showing the phrase editor](/Documentation/screen_2.png)
-
-![Chain editor](/Documentation/screen_3.png)
