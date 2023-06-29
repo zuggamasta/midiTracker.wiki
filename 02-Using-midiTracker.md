@@ -1,6 +1,6 @@
 MidiTracker is controlled by your keyboard. This document shows the keymap which midiTracker has preconfigured, you can change the assignment of keys in the top of the main miditracker.py file.
 
-### Change Screens
+## Change Screens
 
 ```1``` : Song Screen
 
@@ -14,11 +14,11 @@ MidiTracker is controlled by your keyboard. This document shows the keymap which
 
 
 
-### Move the cursor:
+## Move the cursor:
 
 ```Arrow Keys ← → ↑ ↓``` : Navigation on Data Grid
 
-### Edit notes:
+## Edit notes:
 
 ```a``` : Modifier 1 (Screen highlights in green)
 
@@ -36,7 +36,7 @@ MidiTracker is controlled by your keyboard. This document shows the keymap which
 
 &emsp; ```shift + v``` : flood value, writes copy buffer to all steps
 
-### Change Chains and Phrases:
+## Change Chains and Phrases:
 
 ```s``` : Modifier 2 (Screen highlights in yellow/orange)
 
@@ -46,7 +46,7 @@ MidiTracker is controlled by your keyboard. This document shows the keymap which
 
 &emsp; *The arrows for switching between chains and phrases are fipped as it made more sense for me. Makes it feel like there is a wheel you scroll through to get to the element you're looking for.* 
 
-### Other controls:
+## Other controls:
 
 ```w``` : Panic (stops all Midi Messages)
 
