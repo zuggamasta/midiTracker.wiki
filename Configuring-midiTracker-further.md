@@ -4,7 +4,7 @@ I designed midiTracker to be documented as good as I can do it, to give it longe
 
 In the first lines of the main python file you can find the applications keymap. Change the values on the right hand side of the ```:``` to your new key. MidiTracker does not scan for competing keys, so be carful. When changing to a right handed navigation like ```w a s d``` for left up down right, the default modifiers and panic buttons will need to be reassigned, too.
 
-Alphabetic characters are case sensitive so you can use shift as a kind of own modifier. To get the right values for special keys, check the "curses_echo_keys.py" (tbd: ) in the cloned folder.
+Alphabetic characters are case sensitive so you can use shift as a kind of own modifier. To get the right values for special keys, check the "curses_echo_keys.py" (tbd: #40) in the cloned folder.
 
 ```
 
