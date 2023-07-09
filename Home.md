@@ -1,4 +1,3 @@
-Welcome to the
 ```
 v0.2                                    oo          dP    oo 
                                                     88       
@@ -14,4 +13,7 @@ d8888P 88d888b. .d8888b. .d8888b. 88  .dP  .d8888b. 88d888b.
   88   88       88.  .88 88.  ... 88  `8b. 88.  ... 88       
   dP   dP       `8888'P8 `88888P' dP   `YP `88888P' dP       
 ```                                 
-wiki!
+
+## Videos
+Example video, showing midiTracker in use. Running on a RaspberryPi and controlling my modular rig via midi and midi to CV.
+[![Example Video on YouTube](https://img.youtube.com/vi/eGwgN3HGxMw/0.jpg)](https://www.youtube.com/watch?v=eGwgN3HGxMw)
