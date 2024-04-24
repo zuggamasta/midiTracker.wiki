@@ -11,7 +11,7 @@ I learned how to use git and the CLI from well documented projects. Prerequisite
 - ```python3 -m pip install mido```
 - ```python3 -m pip install python-rtmidi```
 - ```python3 -m pip install rtmidi```
-- ```python3 -m pip install cx_freeze``` if you want to build a one click application.
+
 ## Starting midiTracker the first time
 - Now you should be able to start miditracker.py by doing so from the console with ```python3 midiTracker.py```
 - Check out the first lines of miditracker.py to tailor the app to your liking. I've marked values that can be easily changed with ```# USER EDITABLE CONSTANTS```
