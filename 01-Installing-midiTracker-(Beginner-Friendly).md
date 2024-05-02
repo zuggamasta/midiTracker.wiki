@@ -8,9 +8,9 @@ I learned how to use git and the CLI from well documented projects. Prerequisite
 - We will now setup a virtual environment by venv, this keeps your machine clean from these modules and sets up a little environment for midiTracker. ```python3 -m venv env/``` with ```env/``` being a folder realtive to the repository. You can also specify an absolute path with /Users/YOURUSERNAME/ but I keep my env in my project.
 - After the venv is set up we'll need to tell the computer to use it. We do that by activating it read the manual if you're on another system that is not macOS [here](https://docs.python.org/3/library/venv.html#how-venvs-work). For MacOS bash/zsh well go with ```source env/bin/activate```.
 - After the virtual environment is activated you'll see a small (env) next to your username in the ternimal. You'll need to repeat the activation every time you work in or use midiTracker. Now we can swiftly add all our modules to the environment 
+
 - ```python3 -m pip install mido```
 - ```python3 -m pip install python-rtmidi```
-- ```python3 -m pip install rtmidi```
 
 ## Starting midiTracker the first time
 - Now you should be able to start miditracker.py by doing so from the console with ```python3 midiTracker.py```
